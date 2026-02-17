@@ -1,19 +1,19 @@
 package com.example.lib
 
-fun mainCWWCWW(){
-    WCval dWCWCWCayOfTheWeek = 2
+fun main(){
+    val dayOfTheWeek = 2
     //Ctrl k Ctrl c /
     //Ctrl k Ctrl U /
 //    if(dayOfTheWeek == 1){
 //        println("Es lunes")
-//    } else if(day MIKEEEEE TE ODIOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOEWFCOfTheWeek == 2){
+//    } else if(dayOfTheWeek == 2){
 //        println("Es martes")
 //    }
 //}
     when(dayOfTheWeek){
         1 -> println("Es lunes")
         2 -> {
-            println("Es m         TE ODIO MAIKEEEEE artes")
+            println("Es martes")
             println("Haciendo cositas")
         }
         3 -> println("Es miercoles")
