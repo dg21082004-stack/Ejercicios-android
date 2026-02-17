@@ -21,5 +21,6 @@ fun main(){
         5 -> println("Es viernes")
         6 -> println("Es sabado")
         7 -> println("Es domingo")
+        //haciendo un cambio
     }
 }
