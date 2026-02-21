@@ -28,6 +28,9 @@ fun main(){
         //Cmbio chido 2
         //cambio pequeño del chido 2
         //OTRO CAMBIO QUE SE ME OLVIDO
+
+        //pantalla inicio
+        //agregar lo que me falta
     }
 }
 
